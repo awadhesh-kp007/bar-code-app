@@ -1,0 +1,106 @@
+# Java / Maven
+target/
+*.class
+*.war
+*.ear
+*.jar
+!**/src/main/**/*.jar
+*.nar
+
+# Spring Boot
+*.pid
+spring.pid
+application.pid
+
+# IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.settings/
+.classpath
+.project
+.factorypath
+bin/
+!**/src/main/resources/bin/
+
+# Node / React Native
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.expo/
+.expo-shared/
+web-build/
+dist/
+build/
+
+# React Native specific
+android/app/build/
+android/.gradle/
+ios/build/
+ios/Pods/
+ios/DerivedData/
+*.xcworkspace
+!default.xcworkspace
+
+# Metro bundler
+.metro-cache/
+.metro-health-check*
+
+# EAS Build
+.eas/
+eas.json.bak
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker
+docker-compose.override.yml
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+log/
+
+# AWS
+.aws/
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Coverage
+coverage/
+.nyc_output/
+jacoco.exec
+
+# Test
+*.test-result
+surefire-reports/
+
+# Certificates
+*.p12
+*.pem
+*.key
+*.crt

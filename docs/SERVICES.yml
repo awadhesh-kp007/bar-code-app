@@ -1,0 +1,22 @@
+services:
+  - port: 8082
+    name: product-service
+    db: barcode_product_db
+  - port: 8083
+    name: barcode-service
+    db: barcode_barcode_db
+  - port: 8084
+    name: inventory-service
+    db: barcode_inventory_db
+  - port: 8085
+    name: scan-history-service
+    db: barcode_scan_history_db
+  - port: 8086
+    name: notification-service
+    db: barcode_notification_db
+  - port: 8087
+    name: analytics-service
+    db: barcode_analytics_db
+  - port: 8088
+    name: admin-service
+    db: barcode_admin_db
